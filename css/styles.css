@@ -1,0 +1,12 @@
+table#searchResult {
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+
+h1 {
+  margin-bottom: 50px;
+}
+
+.none {
+  display: none;
+}

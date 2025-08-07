@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EnglishLearning</title>
+    <link rel="stylesheet" href="css/styles.min.css"></link>
+  </head>
+  <body>
+    <h1>English</h1>
+    <input type="submit" id="start" value="Start">
+    <input type="submit" id="overview" value="Overview">
+    <div id="searchSection" class="none">
+      <label for="searchText">Search</label>
+      <input type="text" id="searchText">
+      <table id="searchResult"></table>
+      <table id="overviewTable"></table>
+    </div>
+    <div id="quizSection" class="none">
+    <p id="question">もじ</p>
+    <input type="text" id="userAns">
+    <input type="submit" id="ansBtn" value="Answer">
+    <p id="incorrect"></p>
+    <table id="misstable"></table>
+    <input type="submit" id="review" value="Retry" class="none">
+    </div>
+    <script src="js/questions.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
